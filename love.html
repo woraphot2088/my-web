@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>love message</title>
+    <style> 
+       body { 
+           background: linear-gradient(to right, #ff9a9e, #fed0c4);
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           height: 100vh;
+           font-family: "Tahoma", sans-serif;
+           
+       }
+       .card {
+           background: white;
+           padding: 40px;
+           border-radius: 20px;
+           text-align: center;
+           box-shadow: 0 10px 25px rgba (0,0,0,0.2);
+             
+       }
+       button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #ff6b81;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+            
+       }
+       button:hover {
+           background: #ff4757;
+       }
+       h1 {
+           color: #ff4757;
+           
+       }
+    </style>
+  </head>
+<body>
+  
+  <div class="card">
+    <h1 id="message">click❤️</h1>
+   <button onclick="showlove()"> click hear
+     </button>
+  </div>
+  
+  <script>
+    function showlove() {
+      document.getElementById("message").innerText ="I Love You❤️"
+    }
+  </script>
+</body>
+
+</html>
